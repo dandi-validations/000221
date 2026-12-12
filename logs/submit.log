@@ -1,0 +1,1163 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2.sif to /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-12T19:04:20+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-12T19:04:20+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0: dandi validate (streaming) of Dandiset 000221 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000221 --output ./derivatives bash './code/run.sh' '.' '000221' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000221/draft/dandiset.yaml?versionId=hhcBFR0JuDvy9_EtxkaVHuISHBw3KC6Z'"...
+2026-12-12T19:04:20+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.0.2"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 000221 from its S3 manifest ===
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI215/sub-HI215_ses-HI215-071019_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI215/sub-HI215_ses-HI215-071619_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI215/sub-HI215_ses-HI215-071219_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI215/sub-HI215_ses-HI215-072019_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI215/sub-HI215_ses-HI215-071819_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI215/sub-HI215_ses-HI215-071419_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI215/sub-HI215_ses-HI215-071919_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI215/sub-HI215_ses-HI215-071319_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI215/sub-HI215_ses-HI215-071719_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI192/sub-HI192_ses-HI192-061519_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI192/sub-HI192_ses-HI192-061719_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI192/sub-HI192_ses-HI192-061219_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI192/sub-HI192_ses-HI192-061819_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI219/sub-HI219_ses-HI219-080219_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC007/sub-SC007_ses-SC007-020718_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC007/sub-SC007_ses-SC007-020318_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC007/sub-SC007_ses-SC007-020518_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC007/sub-SC007_ses-SC007-020418_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC007/sub-SC007_ses-SC007-021118_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC007/sub-SC007_ses-SC007-020618_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI202/sub-HI202_ses-HI202-061919_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI202/sub-HI202_ses-HI202-061719_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI220/sub-HI220_ses-HI220-080119_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI211/sub-HI211_ses-HI211-072319_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI211/sub-HI211_ses-HI211-073019_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI211/sub-HI211_ses-HI211-072819_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI211/sub-HI211_ses-HI211-072219_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI217/sub-HI217_ses-HI217-081119_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI217/sub-HI217_ses-HI217-081219_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI208/sub-HI208_ses-HI208-070119_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI208/sub-HI208_ses-HI208-070519_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI208/sub-HI208_ses-HI208-070219_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI208/sub-HI208_ses-HI208-070419_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI226/sub-HI226_ses-HI226-082019_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI226/sub-HI226_ses-HI226-082119_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC005/sub-SC005_ses-SC005-122117_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC005/sub-SC005_ses-SC005-121817_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC005/sub-SC005_ses-SC005-122017_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC005/sub-SC005_ses-SC005-122417_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI200/sub-HI200_ses-HI200-060619_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI200/sub-HI200_ses-HI200-060419_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI200/sub-HI200_ses-HI200-060519_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI198/sub-HI198_ses-HI198-060619_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI198/sub-HI198_ses-HI198-060319_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI189/sub-HI189_ses-HI189-042619_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI189/sub-HI189_ses-HI189-042319_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI189/sub-HI189_ses-HI189-042519_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI194/sub-HI194_ses-HI194-051619_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI194/sub-HI194_ses-HI194-050719_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI194/sub-HI194_ses-HI194-051419_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI194/sub-HI194_ses-HI194-051719_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC009/sub-SC009_ses-SC009-112918_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC009/sub-SC009_ses-SC009-112518_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC009/sub-SC009_ses-SC009-112718_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC009/sub-SC009_ses-SC009-112618_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC009/sub-SC009_ses-SC009-112418_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC009/sub-SC009_ses-SC009-112818_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI204/sub-HI204_ses-HI204-062519_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI204/sub-HI204_ses-HI204-062319_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI222/sub-HI222_ses-HI222-080219_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI222/sub-HI222_ses-HI222-080119_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI222/sub-HI222_ses-HI222-080319_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC001/sub-SC001_ses-SC001-102917_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC001/sub-SC001_ses-SC001-102817_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC001/sub-SC001_ses-SC001-110117_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC001/sub-SC001_ses-SC001-102617_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC001/sub-SC001_ses-SC001-102517_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI213/sub-HI213_ses-HI213-070519_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI213/sub-HI213_ses-HI213-071019_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI213/sub-HI213_ses-HI213-070719_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI213/sub-HI213_ses-HI213-071619_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI213/sub-HI213_ses-HI213-071919_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI213/sub-HI213_ses-HI213-070819_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI215/sub-HI215_ses-HI215-071119_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI215/sub-HI215_ses-HI215-071519_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI192/sub-HI192_ses-HI192-061619_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI192/sub-HI192_ses-HI192-061419_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI219/sub-HI219_ses-HI219-073019_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI219/sub-HI219_ses-HI219-080119_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI219/sub-HI219_ses-HI219-073119_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC007/sub-SC007_ses-SC007-021018_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC007/sub-SC007_ses-SC007-020918_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC007/sub-SC007_ses-SC007-020818_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI202/sub-HI202_ses-HI202-062019_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI202/sub-HI202_ses-HI202-061819_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI220/sub-HI220_ses-HI220-073019_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI220/sub-HI220_ses-HI220-073119_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI211/sub-HI211_ses-HI211-072719_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI211/sub-HI211_ses-HI211-072919_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI211/sub-HI211_ses-HI211-072519_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI211/sub-HI211_ses-HI211-072419_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI217/sub-HI217_ses-HI217-081319_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI217/sub-HI217_ses-HI217-081419_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI217/sub-HI217_ses-HI217-081019_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI217/sub-HI217_ses-HI217-081619_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI208/sub-HI208_ses-HI208-070319_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI226/sub-HI226_ses-HI226-082219_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI226/sub-HI226_ses-HI226-082319_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC005/sub-SC005_ses-SC005-122517_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC005/sub-SC005_ses-SC005-122317_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC005/sub-SC005_ses-SC005-122217_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC005/sub-SC005_ses-SC005-121917_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI198/sub-HI198_ses-HI198-060419_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI198/sub-HI198_ses-HI198-060719_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI198/sub-HI198_ses-HI198-060519_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI189/sub-HI189_ses-HI189-042719_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI189/sub-HI189_ses-HI189-042819_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI194/sub-HI194_ses-HI194-051019_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI194/sub-HI194_ses-HI194-050919_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI194/sub-HI194_ses-HI194-050819_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI194/sub-HI194_ses-HI194-051519_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC009/sub-SC009_ses-SC009-112118_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC009/sub-SC009_ses-SC009-112318_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC009/sub-SC009_ses-SC009-112218_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI204/sub-HI204_ses-HI204-062419_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI204/sub-HI204_ses-HI204-062819_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI204/sub-HI204_ses-HI204-062719_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI222/sub-HI222_ses-HI222-073119_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC001/sub-SC001_ses-SC001-102717_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC001/sub-SC001_ses-SC001-103017_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC001/sub-SC001_ses-SC001-103117_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI213/sub-HI213_ses-HI213-070919_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI213/sub-HI213_ses-HI213-071819_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI213/sub-HI213_ses-HI213-071719_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI213/sub-HI213_ses-HI213-070619_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI207/sub-HI207_ses-HI207-062919_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI225/sub-HI225_ses-HI225-072319_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI225/sub-HI225_ses-HI225-072619_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI225/sub-HI225_ses-HI225-072419_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC004/sub-SC004_ses-SC004-121817_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC004/sub-SC004_ses-SC004-122417_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC004/sub-SC004_ses-SC004-122017_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI197/sub-HI197_ses-HI197-053019_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI197/sub-HI197_ses-HI197-060319_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI188/sub-HI188_ses-HI188-041119_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI193/sub-HI193_ses-HI193-050319_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI193/sub-HI193_ses-HI193-050219_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI193/sub-HI193_ses-HI193-051519_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI193/sub-HI193_ses-HI193-050419_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI193/sub-HI193_ses-HI193-051319_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC008/sub-SC008_ses-SC008-112718_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC008/sub-SC008_ses-SC008-113018_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC008/sub-SC008_ses-SC008-120218_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC008/sub-SC008_ses-SC008-112818_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC008/sub-SC008_ses-SC008-120318_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI203/sub-HI203_ses-HI203-062019_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI203/sub-HI203_ses-HI203-061819_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI212/sub-HI212_ses-HI212-071819_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI212/sub-HI212_ses-HI212-071919_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI218/sub-HI218_ses-HI218-081919_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI218/sub-HI218_ses-HI218-081319_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI218/sub-HI218_ses-HI218-081419_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI173/sub-HI173_ses-HI173-122818_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI218/sub-HI218_ses-HI218-081819_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI173/sub-HI173_ses-HI173-122918_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI209/sub-HI209_ses-HI209-080719_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI227/sub-HI227_ses-HI227-082219_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI209/sub-HI209_ses-HI209-081019_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC006/sub-SC006_ses-SC006-011518_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC006/sub-SC006_ses-SC006-011218_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC006/sub-SC006_ses-SC006-011018_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC006/sub-SC006_ses-SC006-010918_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI201/sub-HI201_ses-HI201-061119_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI201/sub-HI201_ses-HI201-061219_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI210/sub-HI210_ses-HI210-080619_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI210/sub-HI210_ses-HI210-080819_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI213/sub-HI213_ses-HI213-070419_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI207/sub-HI207_ses-HI207-062819_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI207/sub-HI207_ses-HI207-070119_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI207/sub-HI207_ses-HI207-063019_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI225/sub-HI225_ses-HI225-072519_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC004/sub-SC004_ses-SC004-122517_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC004/sub-SC004_ses-SC004-122117_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC004/sub-SC004_ses-SC004-121917_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC004/sub-SC004_ses-SC004-122217_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI197/sub-HI197_ses-HI197-060219_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI197/sub-HI197_ses-HI197-060119_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI197/sub-HI197_ses-HI197-053119_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI188/sub-HI188_ses-HI188-041019_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI193/sub-HI193_ses-HI193-050119_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI193/sub-HI193_ses-HI193-051419_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI193/sub-HI193_ses-HI193-050719_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI193/sub-HI193_ses-HI193-043019_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC008/sub-SC008_ses-SC008-112918_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC008/sub-SC008_ses-SC008-120118_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC008/sub-SC008_ses-SC008-112618_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI203/sub-HI203_ses-HI203-061719_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI203/sub-HI203_ses-HI203-061919_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI212/sub-HI212_ses-HI212-071219_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI212/sub-HI212_ses-HI212-071619_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI212/sub-HI212_ses-HI212-071719_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI212/sub-HI212_ses-HI212-072019_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI212/sub-HI212_ses-HI212-071519_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI218/sub-HI218_ses-HI218-081519_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI218/sub-HI218_ses-HI218-081619_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI218/sub-HI218_ses-HI218-081719_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI173/sub-HI173_ses-HI173-123118_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI173/sub-HI173_ses-HI173-123018_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI209/sub-HI209_ses-HI209-080619_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI209/sub-HI209_ses-HI209-080819_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI209/sub-HI209_ses-HI209-080519_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI209/sub-HI209_ses-HI209-080919_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI227/sub-HI227_ses-HI227-082019_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI227/sub-HI227_ses-HI227-082119_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI227/sub-HI227_ses-HI227-082319_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC006/sub-SC006_ses-SC006-011118_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC006/sub-SC006_ses-SC006-011318_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC006/sub-SC006_ses-SC006-011418_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC006/sub-SC006_ses-SC006-011618_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI201/sub-HI201_ses-HI201-061319_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI210/sub-HI210_ses-HI210-081119_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI210/sub-HI210_ses-HI210-081219_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI210/sub-HI210_ses-HI210-080919_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI210/sub-HI210_ses-HI210-081019_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI159/sub-HI159_ses-HI159-090818_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI159/sub-HI159_ses-HI159-090718_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI159/sub-HI159_ses-HI159-090918_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC028/sub-SC028_ses-SC028-100119_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC028/sub-SC028_ses-SC028-092719_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC028/sub-SC028_ses-SC028-092519_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC028/sub-SC028_ses-SC028-100219_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC028/sub-SC028_ses-SC028-092819_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC028/sub-SC028_ses-SC028-100419_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI168/sub-HI168_ses-HI168-111618_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC020/sub-SC020_ses-SC020-040619_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC020/sub-SC020_ses-SC020-040119_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC020/sub-SC020_ses-SC020-040519_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI223/sub-HI223_ses-HI223-072519_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI223/sub-HI223_ses-HI223-072619_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC002/sub-SC002_ses-SC002-120917_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC002/sub-SC002_ses-SC002-120317_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC002/sub-SC002_ses-SC002-120717_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC002/sub-SC002_ses-SC002-120617_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC391203/sub-SC391203_ses-SC391203-101917_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI214/sub-HI214_ses-HI214-070719_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI214/sub-HI214_ses-HI214-070519_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI214/sub-HI214_ses-HI214-070919_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI214/sub-HI214_ses-HI214-071719_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI214/sub-HI214_ses-HI214-071919_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI210/sub-HI210_ses-HI210-080719_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI159/sub-HI159_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI159/sub-HI159_ses-HI159-090418_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI159/sub-HI159_ses-HI159-090618_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI159/sub-HI159_ses-HI159-090518_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC028/sub-SC028_ses-SC028-100319_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC028/sub-SC028_ses-SC028-092619_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI168/sub-HI168_ses-HI168-111418_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI168/sub-HI168_ses-HI168-111518_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC020/sub-SC020_ses-SC020-040719_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC020/sub-SC020_ses-SC020-040219_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC020/sub-SC020_ses-SC020-040319_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC020/sub-SC020_ses-SC020-040419_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI223/sub-HI223_ses-HI223-072319_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI223/sub-HI223_ses-HI223-072419_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC002/sub-SC002_ses-SC002-120517_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC002/sub-SC002_ses-SC002-120417_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC002/sub-SC002_ses-SC002-120817_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC391203/sub-SC391203_ses-SC391203-102117_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-SC391203/sub-SC391203_ses-SC391203-102017_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI214/sub-HI214_ses-HI214-071619_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI214/sub-HI214_ses-HI214-071019_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI214/sub-HI214_ses-HI214-070619_ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000221/sub-HI214/sub-HI214_ses-HI214-071119_ecephys+ogen.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 263)
+Registered 263 of 263 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 000221 (--missing-file-content=stream, -J 8) ===
+2026-12-12 19:04:28,798 [    INFO] Validating 263 files
+2026-12-12 19:04:40,446 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 19:04:40,500 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 19:04:40,664 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 19:04:40,671 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 19:04:41,145 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 19:04:41,195 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 19:04:41,235 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 19:04:41,263 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [15] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:04:41,709 [    INFO] [1/263] sub-HI214/sub-HI214_ses-HI214-071919_ecephys+ogen.nwb: 23 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [62] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [13] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [64] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:04:42,339 [    INFO] [2/263] sub-HI214/sub-HI214_ses-HI214-071619_ecephys+ogen.nwb: 21 issues
+2026-12-12 19:04:42,436 [    INFO] [3/263] sub-HI214/sub-HI214_ses-HI214-070719_ecephys+ogen.nwb: 70 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [37] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [27] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [38] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [68] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:04:42,750 [    INFO] [4/263] sub-HI214/sub-HI214_ses-HI214-071019_ecephys+ogen.nwb: 45 issues
+2026-12-12 19:04:42,778 [    INFO] [5/263] sub-HI214/sub-HI214_ses-HI214-070619_ecephys+ogen.nwb: 72 issues
+2026-12-12 19:04:42,881 [    INFO] [6/263] sub-HI214/sub-HI214_ses-HI214-070519_ecephys+ogen.nwb: 46 issues
+2026-12-12 19:04:43,102 [    INFO] [7/263] sub-HI214/sub-HI214_ses-HI214-071719_ecephys+ogen.nwb: 35 issues
+2026-12-12 19:04:43,118 [    INFO] [8/263] sub-HI214/sub-HI214_ses-HI214-070919_ecephys+ogen.nwb: 76 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [26] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:04:44,157 [    INFO] [9/263] sub-HI214/sub-HI214_ses-HI214-071119_ecephys+ogen.nwb: 34 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [10] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:04:45,255 [    INFO] [10/263] sub-HI227/sub-HI227_ses-HI227-082119_ecephys+ogen.nwb: 18 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [56] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [34] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [29] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [27] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [35] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:04:45,950 [    INFO] [11/263] sub-HI227/sub-HI227_ses-HI227-082319_ecephys+ogen.nwb: 64 issues
+2026-12-12 19:04:45,951 [    INFO] [12/263] sub-HI220/sub-HI220_ses-HI220-073019_ecephys+ogen.nwb: 37 issues
+2026-12-12 19:04:45,967 [    INFO] [13/263] sub-HI220/sub-HI220_ses-HI220-080119_ecephys+ogen.nwb: 35 issues
+2026-12-12 19:04:45,991 [    INFO] [14/263] sub-HI227/sub-HI227_ses-HI227-082219_ecephys+ogen.nwb: 42 issues
+2026-12-12 19:04:46,114 [    INFO] [15/263] sub-HI227/sub-HI227_ses-HI227-082019_ecephys+ogen.nwb: 43 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [29] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:04:46,477 [    INFO] [16/263] sub-HI220/sub-HI220_ses-HI220-073119_ecephys+ogen.nwb: 37 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [43] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:04:47,216 [    INFO] [17/263] sub-HI226/sub-HI226_ses-HI226-082019_ecephys+ogen.nwb: 51 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [7] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:04:47,493 [    INFO] [18/263] sub-HI226/sub-HI226_ses-HI226-082219_ecephys+ogen.nwb: 15 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [18] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:04:48,492 [    INFO] [19/263] sub-HI226/sub-HI226_ses-HI226-082319_ecephys+ogen.nwb: 26 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [18] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [15] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:04:48,956 [    INFO] [20/263] sub-HI219/sub-HI219_ses-HI219-080119_ecephys+ogen.nwb: 26 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [28] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:04:49,107 [    INFO] [21/263] sub-HI219/sub-HI219_ses-HI219-080219_ecephys+ogen.nwb: 23 issues
+2026-12-12 19:04:49,274 [    INFO] [22/263] sub-HI219/sub-HI219_ses-HI219-073119_ecephys+ogen.nwb: 36 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [23] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [23] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:04:49,522 [    INFO] [23/263] sub-HI219/sub-HI219_ses-HI219-073019_ecephys+ogen.nwb: 31 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [58] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:04:49,695 [    INFO] [24/263] sub-SC005/sub-SC005_ses-SC005-121917_ecephys+ogen.nwb: 31 issues
+2026-12-12 19:04:49,826 [    INFO] [25/263] sub-HI226/sub-HI226_ses-HI226-082119_ecephys+ogen.nwb: 66 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [27] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:04:50,093 [    INFO] [26/263] sub-SC005/sub-SC005_ses-SC005-122317_ecephys+ogen.nwb: 35 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [18] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:04:51,047 [    INFO] [27/263] sub-SC005/sub-SC005_ses-SC005-122417_ecephys+ogen.nwb: 26 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [47] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:04:51,702 [    INFO] [28/263] sub-SC005/sub-SC005_ses-SC005-122217_ecephys+ogen.nwb: 55 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [14] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [10] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [16] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:04:52,314 [    INFO] [29/263] sub-SC005/sub-SC005_ses-SC005-122517_ecephys+ogen.nwb: 22 issues
+2026-12-12 19:04:52,448 [    INFO] [30/263] sub-HI217/sub-HI217_ses-HI217-081119_ecephys+ogen.nwb: 18 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [22] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [9] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [38] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:04:52,711 [    INFO] [31/263] sub-SC005/sub-SC005_ses-SC005-122017_ecephys+ogen.nwb: 24 issues
+2026-12-12 19:04:52,756 [    INFO] [32/263] sub-SC005/sub-SC005_ses-SC005-122117_ecephys+ogen.nwb: 30 issues
+2026-12-12 19:04:52,760 [    INFO] [33/263] sub-HI217/sub-HI217_ses-HI217-081319_ecephys+ogen.nwb: 17 issues
+2026-12-12 19:04:52,817 [    INFO] [34/263] sub-SC005/sub-SC005_ses-SC005-121817_ecephys+ogen.nwb: 46 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [13] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:04:53,332 [    INFO] [35/263] sub-HI217/sub-HI217_ses-HI217-081219_ecephys+ogen.nwb: 21 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [21] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [12] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:04:54,441 [    INFO] [36/263] sub-HI217/sub-HI217_ses-HI217-081619_ecephys+ogen.nwb: 29 issues
+2026-12-12 19:04:54,666 [    INFO] [37/263] sub-HI217/sub-HI217_ses-HI217-081419_ecephys+ogen.nwb: 20 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [15] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:04:55,135 [    INFO] [38/263] sub-HI217/sub-HI217_ses-HI217-081019_ecephys+ogen.nwb: 23 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [32] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [37] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:04:55,591 [    INFO] [39/263] sub-SC007/sub-SC007_ses-SC007-020518_ecephys+ogen.nwb: 40 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [36] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [29] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:04:56,076 [    INFO] [40/263] sub-SC007/sub-SC007_ses-SC007-020418_ecephys+ogen.nwb: 45 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [40] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:04:56,395 [    INFO] [41/263] sub-SC007/sub-SC007_ses-SC007-020318_ecephys+ogen.nwb: 48 issues
+2026-12-12 19:04:56,432 [    INFO] [42/263] sub-SC007/sub-SC007_ses-SC007-021118_ecephys+ogen.nwb: 44 issues
+2026-12-12 19:04:56,447 [    INFO] [43/263] sub-SC007/sub-SC007_ses-SC007-020618_ecephys+ogen.nwb: 37 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [30] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:04:57,364 [    INFO] [44/263] sub-SC007/sub-SC007_ses-SC007-020718_ecephys+ogen.nwb: 38 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [38] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:04:57,905 [    INFO] [45/263] sub-SC007/sub-SC007_ses-SC007-020818_ecephys+ogen.nwb: 46 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [43] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [41] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:04:58,744 [    INFO] [46/263] sub-SC007/sub-SC007_ses-SC007-020918_ecephys+ogen.nwb: 51 issues
+2026-12-12 19:04:58,766 [    INFO] [47/263] sub-SC007/sub-SC007_ses-SC007-021018_ecephys+ogen.nwb: 49 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [36] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [74] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [37] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:04:59,536 [    INFO] [48/263] sub-SC004/sub-SC004_ses-SC004-122217_ecephys+ogen.nwb: 44 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [32] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:04:59,892 [    INFO] [49/263] sub-SC004/sub-SC004_ses-SC004-121817_ecephys+ogen.nwb: 82 issues
+2026-12-12 19:04:59,974 [    INFO] [50/263] sub-SC004/sub-SC004_ses-SC004-122417_ecephys+ogen.nwb: 40 issues
+2026-12-12 19:05:00,025 [    INFO] [51/263] sub-SC004/sub-SC004_ses-SC004-122017_ecephys+ogen.nwb: 45 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [31] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:00,651 [    INFO] [52/263] sub-SC004/sub-SC004_ses-SC004-122117_ecephys+ogen.nwb: 39 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [60] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:01,325 [    INFO] [53/263] sub-SC004/sub-SC004_ses-SC004-121917_ecephys+ogen.nwb: 68 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [39] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [35] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [51] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:02,284 [    INFO] [54/263] sub-HI192/sub-HI192_ses-HI192-061819_ecephys+ogen.nwb: 43 issues
+2026-12-12 19:05:02,303 [    INFO] [55/263] sub-SC004/sub-SC004_ses-SC004-122517_ecephys+ogen.nwb: 47 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [16] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:02,594 [    INFO] [56/263] sub-HI192/sub-HI192_ses-HI192-061619_ecephys+ogen.nwb: 59 issues
+2026-12-12 19:05:02,614 [    INFO] [57/263] sub-HI192/sub-HI192_ses-HI192-061219_ecephys+ogen.nwb: 24 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [28] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [19] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:02,967 [    INFO] [58/263] sub-HI192/sub-HI192_ses-HI192-061519_ecephys+ogen.nwb: 36 issues
+2026-12-12 19:05:03,211 [    INFO] [59/263] sub-HI192/sub-HI192_ses-HI192-061419_ecephys+ogen.nwb: 27 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [61] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:03,737 [    INFO] [60/263] sub-HI192/sub-HI192_ses-HI192-061719_ecephys+ogen.nwb: 69 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [26] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:04,272 [    INFO] [61/263] sub-HI203/sub-HI203_ses-HI203-061919_ecephys+ogen.nwb: 34 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [21] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [23] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:04,966 [    INFO] [62/263] sub-HI203/sub-HI203_ses-HI203-061719_ecephys+ogen.nwb: 29 issues
+2026-12-12 19:05:05,120 [    INFO] [63/263] sub-HI203/sub-HI203_ses-HI203-061819_ecephys+ogen.nwb: 31 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [38] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [19] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:05,556 [    INFO] [64/263] sub-HI203/sub-HI203_ses-HI203-062019_ecephys+ogen.nwb: 46 issues
+2026-12-12 19:05:05,576 [    INFO] [65/263] sub-HI213/sub-HI213_ses-HI213-070919_ecephys+ogen.nwb: 27 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [49] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [67] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [24] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:06,500 [    INFO] [66/263] sub-HI213/sub-HI213_ses-HI213-071019_ecephys+ogen.nwb: 57 issues
+2026-12-12 19:05:06,557 [    INFO] [67/263] sub-HI213/sub-HI213_ses-HI213-071819_ecephys+ogen.nwb: 32 issues
+2026-12-12 19:05:06,681 [    INFO] [68/263] sub-HI213/sub-HI213_ses-HI213-070519_ecephys+ogen.nwb: 75 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [62] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:07,624 [    INFO] [69/263] sub-HI213/sub-HI213_ses-HI213-070719_ecephys+ogen.nwb: 70 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [24] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [54] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [34] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [29] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:08,427 [    INFO] [70/263] sub-HI213/sub-HI213_ses-HI213-071919_ecephys+ogen.nwb: 32 issues
+2026-12-12 19:05:08,474 [    INFO] [71/263] sub-HI213/sub-HI213_ses-HI213-070619_ecephys+ogen.nwb: 62 issues
+2026-12-12 19:05:08,610 [    INFO] [72/263] sub-HI213/sub-HI213_ses-HI213-071719_ecephys+ogen.nwb: 42 issues
+2026-12-12 19:05:08,697 [    INFO] [73/263] sub-HI213/sub-HI213_ses-HI213-071619_ecephys+ogen.nwb: 37 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [5] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:09,254 [    INFO] [74/263] sub-SC002/sub-SC002_ses-SC002-120417_ecephys+ogen.nwb: 13 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [47] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [39] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:09,808 [    INFO] [75/263] sub-HI213/sub-HI213_ses-HI213-070419_ecephys+ogen.nwb: 55 issues
+2026-12-12 19:05:09,824 [    INFO] [76/263] sub-HI213/sub-HI213_ses-HI213-070819_ecephys+ogen.nwb: 47 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [18] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:10,322 [    INFO] [77/263] sub-SC002/sub-SC002_ses-SC002-120517_ecephys+ogen.nwb: 26 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [3] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:10,543 [    INFO] [78/263] sub-SC002/sub-SC002_ses-SC002-120917_ecephys+ogen.nwb: 11 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [19] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:10,895 [    INFO] [79/263] sub-SC002/sub-SC002_ses-SC002-120617_ecephys+ogen.nwb: 27 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [34] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [12] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:11,456 [    INFO] [80/263] sub-SC002/sub-SC002_ses-SC002-120317_ecephys+ogen.nwb: 20 issues
+2026-12-12 19:05:11,499 [    INFO] [81/263] sub-SC002/sub-SC002_ses-SC002-120817_ecephys+ogen.nwb: 42 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [42] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:12,064 [    INFO] [82/263] sub-SC002/sub-SC002_ses-SC002-120717_ecephys+ogen.nwb: 50 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [29] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [5] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:12,604 [    INFO] [83/263] sub-HI211/sub-HI211_ses-HI211-072819_ecephys+ogen.nwb: 37 issues
+2026-12-12 19:05:12,628 [    INFO] [84/263] sub-HI211/sub-HI211_ses-HI211-072419_ecephys+ogen.nwb: 13 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [31] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [44] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [19] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:13,198 [    INFO] [85/263] sub-HI211/sub-HI211_ses-HI211-072519_ecephys+ogen.nwb: 39 issues
+2026-12-12 19:05:13,283 [    INFO] [86/263] sub-HI211/sub-HI211_ses-HI211-072319_ecephys+ogen.nwb: 52 issues
+2026-12-12 19:05:13,286 [    INFO] [87/263] sub-HI211/sub-HI211_ses-HI211-072919_ecephys+ogen.nwb: 27 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [22] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:14,112 [    INFO] [88/263] sub-HI211/sub-HI211_ses-HI211-072719_ecephys+ogen.nwb: 30 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [48] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [11] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [25] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:14,833 [    INFO] [89/263] sub-HI225/sub-HI225_ses-HI225-072619_ecephys+ogen.nwb: 19 issues
+2026-12-12 19:05:14,843 [    INFO] [90/263] sub-HI211/sub-HI211_ses-HI211-072219_ecephys+ogen.nwb: 56 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [7] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:14,917 [    INFO] [91/263] sub-HI211/sub-HI211_ses-HI211-073019_ecephys+ogen.nwb: 33 issues
+2026-12-12 19:05:15,041 [    INFO] [92/263] sub-HI225/sub-HI225_ses-HI225-072319_ecephys+ogen.nwb: 15 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [18] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [18] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:15,702 [    INFO] [93/263] sub-HI225/sub-HI225_ses-HI225-072519_ecephys+ogen.nwb: 26 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [7] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:15,848 [    INFO] [94/263] sub-SC006/sub-SC006_ses-SC006-011418_ecephys+ogen.nwb: 15 issues
+2026-12-12 19:05:15,937 [    INFO] [95/263] sub-HI225/sub-HI225_ses-HI225-072419_ecephys+ogen.nwb: 26 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [7] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:16,390 [    INFO] [96/263] sub-SC006/sub-SC006_ses-SC006-011018_ecephys+ogen.nwb: 15 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [19] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:17,074 [    INFO] [97/263] sub-SC006/sub-SC006_ses-SC006-011518_ecephys+ogen.nwb: 27 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [24] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:17,484 [    INFO] [98/263] sub-SC006/sub-SC006_ses-SC006-011118_ecephys+ogen.nwb: 32 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [26] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [29] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [16] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:17,955 [    INFO] [99/263] sub-SC006/sub-SC006_ses-SC006-011618_ecephys+ogen.nwb: 34 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [12] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:17,995 [    INFO] [100/263] sub-SC006/sub-SC006_ses-SC006-011318_ecephys+ogen.nwb: 24 issues
+2026-12-12 19:05:18,012 [    INFO] [101/263] sub-SC006/sub-SC006_ses-SC006-010918_ecephys+ogen.nwb: 37 issues
+2026-12-12 19:05:18,165 [    INFO] [102/263] sub-SC006/sub-SC006_ses-SC006-011218_ecephys+ogen.nwb: 20 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [21] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:18,529 [    INFO] [103/263] sub-HI197/sub-HI197_ses-HI197-060319_ecephys+ogen.nwb: 29 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [26] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:18,982 [    INFO] [104/263] sub-HI197/sub-HI197_ses-HI197-060119_ecephys+ogen.nwb: 34 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [10] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:19,250 [    INFO] [105/263] sub-HI197/sub-HI197_ses-HI197-053119_ecephys+ogen.nwb: 18 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [29] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [1] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:19,908 [    INFO] [106/263] sub-HI198/sub-HI198_ses-HI198-060619_ecephys+ogen.nwb: 9 issues
+2026-12-12 19:05:20,077 [    INFO] [107/263] sub-HI197/sub-HI197_ses-HI197-053019_ecephys+ogen.nwb: 37 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [32] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [24] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:20,656 [    INFO] [108/263] sub-HI197/sub-HI197_ses-HI197-060219_ecephys+ogen.nwb: 40 issues
+2026-12-12 19:05:20,841 [    INFO] [109/263] sub-HI198/sub-HI198_ses-HI198-060519_ecephys+ogen.nwb: 32 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [24] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [9] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [49] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:21,266 [    INFO] [110/263] sub-HI198/sub-HI198_ses-HI198-060719_ecephys+ogen.nwb: 17 issues
+2026-12-12 19:05:21,332 [    INFO] [111/263] sub-HI198/sub-HI198_ses-HI198-060419_ecephys+ogen.nwb: 32 issues
+2026-12-12 19:05:21,485 [    INFO] [112/263] sub-HI198/sub-HI198_ses-HI198-060319_ecephys+ogen.nwb: 57 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [29] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:22,277 [    INFO] [113/263] sub-HI209/sub-HI209_ses-HI209-081019_ecephys+ogen.nwb: 37 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [11] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [32] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:22,629 [    INFO] [114/263] sub-HI209/sub-HI209_ses-HI209-080919_ecephys+ogen.nwb: 19 issues
+2026-12-12 19:05:22,875 [    INFO] [115/263] sub-HI209/sub-HI209_ses-HI209-080719_ecephys+ogen.nwb: 40 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [10] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [27] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:23,416 [    INFO] [116/263] sub-HI209/sub-HI209_ses-HI209-080619_ecephys+ogen.nwb: 18 issues
+2026-12-12 19:05:23,735 [    INFO] [117/263] sub-HI209/sub-HI209_ses-HI209-080519_ecephys+ogen.nwb: 35 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [34] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [15] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:24,049 [    INFO] [118/263] sub-HI194/sub-HI194_ses-HI194-051419_ecephys+ogen.nwb: 23 issues
+2026-12-12 19:05:24,284 [    INFO] [119/263] sub-HI209/sub-HI209_ses-HI209-080819_ecephys+ogen.nwb: 42 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [40] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [18] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:24,910 [    INFO] [120/263] sub-HI194/sub-HI194_ses-HI194-050919_ecephys+ogen.nwb: 48 issues
+2026-12-12 19:05:24,924 [    INFO] [121/263] sub-HI194/sub-HI194_ses-HI194-051619_ecephys+ogen.nwb: 26 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [28] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:25,314 [    INFO] [122/263] sub-HI194/sub-HI194_ses-HI194-050719_ecephys+ogen.nwb: 36 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [23] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [27] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:25,888 [    INFO] [123/263] sub-HI194/sub-HI194_ses-HI194-051019_ecephys+ogen.nwb: 31 issues
+2026-12-12 19:05:26,082 [    INFO] [124/263] sub-HI194/sub-HI194_ses-HI194-050819_ecephys+ogen.nwb: 35 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [11] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [21] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:26,535 [    INFO] [125/263] sub-HI194/sub-HI194_ses-HI194-051719_ecephys+ogen.nwb: 19 issues
+2026-12-12 19:05:26,543 [    INFO] [126/263] sub-HI194/sub-HI194_ses-HI194-051519_ecephys+ogen.nwb: 29 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [41] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [28] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:27,496 [    INFO] [127/263] sub-SC009/sub-SC009_ses-SC009-112318_ecephys+ogen.nwb: 49 issues
+2026-12-12 19:05:27,534 [    INFO] [128/263] sub-SC009/sub-SC009_ses-SC009-112118_ecephys+ogen.nwb: 36 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [42] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [19] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:27,847 [    INFO] [129/263] sub-SC009/sub-SC009_ses-SC009-112818_ecephys+ogen.nwb: 50 issues
+2026-12-12 19:05:27,989 [    INFO] [130/263] sub-SC009/sub-SC009_ses-SC009-112218_ecephys+ogen.nwb: 27 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [34] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [14] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [58] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:28,872 [    INFO] [131/263] sub-SC009/sub-SC009_ses-SC009-112918_ecephys+ogen.nwb: 22 issues
+2026-12-12 19:05:28,928 [    INFO] [132/263] sub-SC009/sub-SC009_ses-SC009-112418_ecephys+ogen.nwb: 42 issues
+2026-12-12 19:05:29,097 [    INFO] [133/263] sub-SC009/sub-SC009_ses-SC009-112618_ecephys+ogen.nwb: 66 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [63] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [18] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:30,067 [    INFO] [134/263] sub-SC009/sub-SC009_ses-SC009-112718_ecephys+ogen.nwb: 71 issues
+2026-12-12 19:05:30,111 [    INFO] [135/263] sub-SC009/sub-SC009_ses-SC009-112518_ecephys+ogen.nwb: 26 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [49] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [84] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [32] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:31,209 [    INFO] [136/263] sub-HI207/sub-HI207_ses-HI207-062919_ecephys+ogen.nwb: 40 issues
+2026-12-12 19:05:31,240 [    INFO] [137/263] sub-HI207/sub-HI207_ses-HI207-070119_ecephys+ogen.nwb: 57 issues
+2026-12-12 19:05:31,373 [    INFO] [138/263] sub-HI207/sub-HI207_ses-HI207-063019_ecephys+ogen.nwb: 92 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [36] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:31,713 [    INFO] [139/263] sub-HI207/sub-HI207_ses-HI207-062819_ecephys+ogen.nwb: 44 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [29] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:32,221 [    INFO] [140/263] sub-SC020/sub-SC020_ses-SC020-040619_ecephys+ogen.nwb: 37 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [56] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [6] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:32,719 [    INFO] [141/263] sub-SC020/sub-SC020_ses-SC020-040719_ecephys+ogen.nwb: 64 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [19] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:32,813 [    INFO] [142/263] sub-SC020/sub-SC020_ses-SC020-040219_ecephys+ogen.nwb: 14 issues
+2026-12-12 19:05:32,990 [    INFO] [143/263] sub-SC020/sub-SC020_ses-SC020-040119_ecephys+ogen.nwb: 27 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [3] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:33,740 [    INFO] [144/263] sub-SC020/sub-SC020_ses-SC020-040319_ecephys+ogen.nwb: 11 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [14] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [5] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [48] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:34,234 [    INFO] [145/263] sub-SC001/sub-SC001_ses-SC001-102717_ecephys+ogen.nwb: 13 issues
+2026-12-12 19:05:34,315 [    INFO] [146/263] sub-SC001/sub-SC001_ses-SC001-103117_ecephys+ogen.nwb: 22 issues
+2026-12-12 19:05:34,394 [    INFO] [147/263] sub-SC020/sub-SC020_ses-SC020-040419_ecephys+ogen.nwb: 56 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [43] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:34,940 [    INFO] [148/263] sub-SC020/sub-SC020_ses-SC020-040519_ecephys+ogen.nwb: 51 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [9] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [17] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:35,204 [    INFO] [149/263] sub-SC001/sub-SC001_ses-SC001-110117_ecephys+ogen.nwb: 17 issues
+2026-12-12 19:05:35,368 [    INFO] [150/263] sub-SC001/sub-SC001_ses-SC001-102517_ecephys+ogen.nwb: 25 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [18] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:35,702 [    INFO] [151/263] sub-SC001/sub-SC001_ses-SC001-102617_ecephys+ogen.nwb: 26 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [10] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:36,146 [    INFO] [152/263] sub-SC001/sub-SC001_ses-SC001-103017_ecephys+ogen.nwb: 18 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [14] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:36,731 [    INFO] [153/263] sub-SC001/sub-SC001_ses-SC001-102917_ecephys+ogen.nwb: 22 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [30] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [31] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:37,644 [    INFO] [154/263] sub-SC001/sub-SC001_ses-SC001-102817_ecephys+ogen.nwb: 38 issues
+2026-12-12 19:05:37,845 [    INFO] [155/263] sub-HI223/sub-HI223_ses-HI223-072319_ecephys+ogen.nwb: 39 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [5] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [60] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [28] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [45] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:38,489 [    INFO] [156/263] sub-HI204/sub-HI204_ses-HI204-062819_ecephys+ogen.nwb: 13 issues
+2026-12-12 19:05:38,689 [    INFO] [157/263] sub-HI204/sub-HI204_ses-HI204-062319_ecephys+ogen.nwb: 36 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [61] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:38,895 [    INFO] [158/263] sub-HI223/sub-HI223_ses-HI223-072619_ecephys+ogen.nwb: 68 issues
+2026-12-12 19:05:38,902 [    INFO] [159/263] sub-HI223/sub-HI223_ses-HI223-072519_ecephys+ogen.nwb: 53 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [2] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:38,993 [    INFO] [160/263] sub-HI204/sub-HI204_ses-HI204-062519_ecephys+ogen.nwb: 10 issues
+2026-12-12 19:05:39,189 [    INFO] [161/263] sub-HI223/sub-HI223_ses-HI223-072419_ecephys+ogen.nwb: 69 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [18] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:40,169 [    INFO] [162/263] sub-HI204/sub-HI204_ses-HI204-062419_ecephys+ogen.nwb: 26 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [27] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [26] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:40,709 [    INFO] [163/263] sub-HI204/sub-HI204_ses-HI204-062719_ecephys+ogen.nwb: 35 issues
+2026-12-12 19:05:40,915 [    INFO] [164/263] sub-HI193/sub-HI193_ses-HI193-043019_ecephys+ogen.nwb: 34 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [9] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:41,120 [    INFO] [165/263] sub-HI193/sub-HI193_ses-HI193-051519_ecephys+ogen.nwb: 17 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [16] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [15] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:41,661 [    INFO] [166/263] sub-HI193/sub-HI193_ses-HI193-050319_ecephys+ogen.nwb: 24 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [12] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:41,886 [    INFO] [167/263] sub-HI193/sub-HI193_ses-HI193-051419_ecephys+ogen.nwb: 23 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [50] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:42,081 [    INFO] [168/263] sub-HI193/sub-HI193_ses-HI193-051319_ecephys+ogen.nwb: 20 issues
+2026-12-12 19:05:42,132 [    INFO] [169/263] sub-HI193/sub-HI193_ses-HI193-050419_ecephys+ogen.nwb: 58 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [26] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:42,865 [    INFO] [170/263] sub-HI193/sub-HI193_ses-HI193-050219_ecephys+ogen.nwb: 34 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [24] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:43,236 [    INFO] [171/263] sub-HI193/sub-HI193_ses-HI193-050119_ecephys+ogen.nwb: 32 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [28] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [39] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:43,835 [    INFO] [172/263] sub-HI215/sub-HI215_ses-HI215-071619_ecephys+ogen.nwb: 36 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [23] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:44,088 [    INFO] [173/263] sub-HI193/sub-HI193_ses-HI193-050719_ecephys+ogen.nwb: 47 issues
+2026-12-12 19:05:44,239 [    INFO] [174/263] sub-HI215/sub-HI215_ses-HI215-071819_ecephys+ogen.nwb: 31 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [25] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [44] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [43] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:45,091 [    INFO] [175/263] sub-HI215/sub-HI215_ses-HI215-071019_ecephys+ogen.nwb: 33 issues
+2026-12-12 19:05:45,306 [    INFO] [176/263] sub-HI215/sub-HI215_ses-HI215-071219_ecephys+ogen.nwb: 52 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [22] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:45,459 [    INFO] [177/263] sub-HI215/sub-HI215_ses-HI215-071419_ecephys+ogen.nwb: 51 issues
+2026-12-12 19:05:45,686 [    INFO] [178/263] sub-HI215/sub-HI215_ses-HI215-072019_ecephys+ogen.nwb: 30 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [23] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [64] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:46,376 [    INFO] [179/263] sub-HI215/sub-HI215_ses-HI215-071719_ecephys+ogen.nwb: 31 issues
+2026-12-12 19:05:46,629 [    INFO] [180/263] sub-HI215/sub-HI215_ses-HI215-071119_ecephys+ogen.nwb: 72 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [34] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [35] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [11] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:47,425 [    INFO] [181/263] sub-HI215/sub-HI215_ses-HI215-071519_ecephys+ogen.nwb: 42 issues
+2026-12-12 19:05:47,555 [    INFO] [182/263] sub-HI215/sub-HI215_ses-HI215-071319_ecephys+ogen.nwb: 43 issues
+2026-12-12 19:05:47,745 [    INFO] [183/263] sub-HI215/sub-HI215_ses-HI215-071919_ecephys+ogen.nwb: 19 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [33] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [47] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [52] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:49,178 [    INFO] [184/263] sub-HI168/sub-HI168_ses-HI168-111518_ecephys+ogen.nwb: 41 issues
+2026-12-12 19:05:49,272 [    INFO] [185/263] sub-HI168/sub-HI168_ses-HI168-111618_ecephys+ogen.nwb: 55 issues
+2026-12-12 19:05:49,441 [    INFO] [186/263] sub-HI168/sub-HI168_ses-HI168-111418_ecephys+ogen.nwb: 60 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [10] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [42] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:49,665 [    INFO] [187/263] sub-SC008/sub-SC008_ses-SC008-112918_ecephys+ogen.nwb: 18 issues
+2026-12-12 19:05:49,776 [    INFO] [188/263] sub-SC008/sub-SC008_ses-SC008-120318_ecephys+ogen.nwb: 50 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [36] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [39] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [54] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:51,068 [    INFO] [189/263] sub-SC008/sub-SC008_ses-SC008-112818_ecephys+ogen.nwb: 44 issues
+2026-12-12 19:05:51,072 [    INFO] [190/263] sub-SC008/sub-SC008_ses-SC008-112718_ecephys+ogen.nwb: 47 issues
+2026-12-12 19:05:51,337 [    INFO] [191/263] sub-SC008/sub-SC008_ses-SC008-120218_ecephys+ogen.nwb: 62 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [17] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [23] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:51,821 [    INFO] [192/263] sub-SC008/sub-SC008_ses-SC008-113018_ecephys+ogen.nwb: 25 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [36] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:52,102 [    INFO] [193/263] sub-SC008/sub-SC008_ses-SC008-120118_ecephys+ogen.nwb: 44 issues
+2026-12-12 19:05:52,124 [    INFO] [194/263] sub-SC008/sub-SC008_ses-SC008-112618_ecephys+ogen.nwb: 31 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [51] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:52,952 [    INFO] [195/263] sub-HI189/sub-HI189_ses-HI189-042719_ecephys+ogen.nwb: 59 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [61] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:53,603 [    INFO] [196/263] sub-HI189/sub-HI189_ses-HI189-042619_ecephys+ogen.nwb: 69 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [33] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [46] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [24] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:54,283 [    INFO] [197/263] sub-HI189/sub-HI189_ses-HI189-042819_ecephys+ogen.nwb: 54 issues
+2026-12-12 19:05:54,399 [    INFO] [198/263] sub-HI189/sub-HI189_ses-HI189-042519_ecephys+ogen.nwb: 32 issues
+2026-12-12 19:05:54,491 [    INFO] [199/263] sub-HI189/sub-HI189_ses-HI189-042319_ecephys+ogen.nwb: 41 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [43] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [27] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [53] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [28] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:55,667 [    INFO] [200/263] sub-SC391203/sub-SC391203_ses-SC391203-101917_ecephys+ogen.nwb: 51 issues
+2026-12-12 19:05:55,689 [    INFO] [201/263] sub-SC391203/sub-SC391203_ses-SC391203-102017_ecephys+ogen.nwb: 35 issues
+2026-12-12 19:05:55,895 [    INFO] [202/263] sub-HI173/sub-HI173_ses-HI173-122918_ecephys+ogen.nwb: 36 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [14] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:56,128 [    INFO] [203/263] sub-HI173/sub-HI173_ses-HI173-123118_ecephys+ogen.nwb: 22 issues
+2026-12-12 19:05:56,218 [    INFO] [204/263] sub-SC391203/sub-SC391203_ses-SC391203-102117_ecephys+ogen.nwb: 61 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [20] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [26] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:57,017 [    INFO] [205/263] sub-HI173/sub-HI173_ses-HI173-123018_ecephys+ogen.nwb: 28 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [38] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:57,332 [    INFO] [206/263] sub-HI173/sub-HI173_ses-HI173-122818_ecephys+ogen.nwb: 34 issues
+2026-12-12 19:05:57,492 [    INFO] [207/263] sub-HI222/sub-HI222_ses-HI222-073119_ecephys+ogen.nwb: 46 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [8] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:58,034 [    INFO] [208/263] sub-HI222/sub-HI222_ses-HI222-080219_ecephys+ogen.nwb: 16 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [19] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [29] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [23] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:58,980 [    INFO] [209/263] sub-HI210/sub-HI210_ses-HI210-081019_ecephys+ogen.nwb: 27 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [68] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:59,075 [    INFO] [210/263] sub-HI222/sub-HI222_ses-HI222-080319_ecephys+ogen.nwb: 37 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [13] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:59,300 [    INFO] [211/263] sub-HI210/sub-HI210_ses-HI210-081119_ecephys+ogen.nwb: 31 issues
+2026-12-12 19:05:59,319 [    INFO] [212/263] sub-HI222/sub-HI222_ses-HI222-080119_ecephys+ogen.nwb: 76 issues
+2026-12-12 19:05:59,330 [    INFO] [213/263] sub-HI210/sub-HI210_ses-HI210-080919_ecephys+ogen.nwb: 21 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [15] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:05:59,968 [    INFO] [214/263] sub-HI210/sub-HI210_ses-HI210-080819_ecephys+ogen.nwb: 23 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [28] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:06:00,369 [    INFO] [215/263] sub-HI210/sub-HI210_ses-HI210-081219_ecephys+ogen.nwb: 36 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [30] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:06:01,069 [    INFO] [216/263] sub-HI210/sub-HI210_ses-HI210-080719_ecephys+ogen.nwb: 38 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [11] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [17] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:06:01,468 [    INFO] [217/263] sub-HI210/sub-HI210_ses-HI210-080619_ecephys+ogen.nwb: 19 issues
+2026-12-12 19:06:01,739 [    INFO] [218/263] sub-HI218/sub-HI218_ses-HI218-081519_ecephys+ogen.nwb: 25 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [24] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [19] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:06:02,235 [    INFO] [219/263] sub-HI218/sub-HI218_ses-HI218-081719_ecephys+ogen.nwb: 27 issues
+2026-12-12 19:06:02,240 [    INFO] [220/263] sub-HI218/sub-HI218_ses-HI218-081619_ecephys+ogen.nwb: 32 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [25] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [27] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:06:02,664 [    INFO] [221/263] sub-HI218/sub-HI218_ses-HI218-081319_ecephys+ogen.nwb: 33 issues
+2026-12-12 19:06:02,988 [    INFO] [222/263] sub-HI218/sub-HI218_ses-HI218-081419_ecephys+ogen.nwb: 35 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [14] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [32] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:06:03,389 [    INFO] [223/263] sub-HI218/sub-HI218_ses-HI218-081819_ecephys+ogen.nwb: 22 issues
+2026-12-12 19:06:03,927 [    INFO] [224/263] sub-HI218/sub-HI218_ses-HI218-081919_ecephys+ogen.nwb: 40 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [44] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [40] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:06:04,436 [    INFO] [225/263] sub-SC028/sub-SC028_ses-SC028-092719_ecephys+ogen.nwb: 52 issues
+2026-12-12 19:06:04,714 [    INFO] [226/263] sub-SC028/sub-SC028_ses-SC028-092819_ecephys+ogen.nwb: 48 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [21] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [43] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:06:05,281 [    INFO] [227/263] sub-SC028/sub-SC028_ses-SC028-100319_ecephys+ogen.nwb: 29 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [49] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:06:05,415 [    INFO] [228/263] sub-SC028/sub-SC028_ses-SC028-100119_ecephys+ogen.nwb: 51 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [35] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:06:05,666 [    INFO] [229/263] sub-SC028/sub-SC028_ses-SC028-092619_ecephys+ogen.nwb: 57 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [32] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:06:06,041 [    INFO] [230/263] sub-SC028/sub-SC028_ses-SC028-100219_ecephys+ogen.nwb: 43 issues
+2026-12-12 19:06:06,232 [    INFO] [231/263] sub-SC028/sub-SC028_ses-SC028-092519_ecephys+ogen.nwb: 40 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [51] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:06:07,274 [    INFO] [232/263] sub-SC028/sub-SC028_ses-SC028-100419_ecephys+ogen.nwb: 59 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [32] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [45] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:06:07,770 [    INFO] [233/263] sub-HI202/sub-HI202_ses-HI202-061819_ecephys+ogen.nwb: 40 issues
+2026-12-12 19:06:07,922 [    INFO] [234/263] sub-HI202/sub-HI202_ses-HI202-061719_ecephys+ogen.nwb: 53 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [39] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [31] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [38] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:06:08,682 [    INFO] [235/263] sub-HI202/sub-HI202_ses-HI202-062019_ecephys+ogen.nwb: 39 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [31] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:06:08,710 [    INFO] [236/263] sub-HI202/sub-HI202_ses-HI202-061919_ecephys+ogen.nwb: 47 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [19] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:06:08,874 [    INFO] [237/263] sub-HI201/sub-HI201_ses-HI201-061119_ecephys+ogen.nwb: 46 issues
+2026-12-12 19:06:08,942 [    INFO] [238/263] sub-HI201/sub-HI201_ses-HI201-061319_ecephys+ogen.nwb: 39 issues
+2026-12-12 19:06:09,137 [    INFO] [239/263] sub-HI201/sub-HI201_ses-HI201-061219_ecephys+ogen.nwb: 27 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [72] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [40] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [66] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:06:10,844 [    INFO] [240/263] sub-HI208/sub-HI208_ses-HI208-070419_ecephys+ogen.nwb: 80 issues
+2026-12-12 19:06:11,278 [    INFO] [241/263] sub-HI208/sub-HI208_ses-HI208-070319_ecephys+ogen.nwb: 48 issues
+2026-12-12 19:06:11,307 [    INFO] [242/263] sub-HI208/sub-HI208_ses-HI208-070219_ecephys+ogen.nwb: 74 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [31] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [31] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:06:11,734 [    INFO] [243/263] sub-HI208/sub-HI208_ses-HI208-070119_ecephys+ogen.nwb: 39 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [31] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:06:11,940 [    INFO] [244/263] sub-HI212/sub-HI212_ses-HI212-071219_ecephys+ogen.nwb: 39 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [56] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [33] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:06:12,204 [    INFO] [245/263] sub-HI212/sub-HI212_ses-HI212-071919_ecephys+ogen.nwb: 39 issues
+2026-12-12 19:06:12,466 [    INFO] [246/263] sub-HI208/sub-HI208_ses-HI208-070519_ecephys+ogen.nwb: 64 issues
+2026-12-12 19:06:12,478 [    INFO] [247/263] sub-HI212/sub-HI212_ses-HI212-071819_ecephys+ogen.nwb: 41 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [13] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:06:13,257 [    INFO] [248/263] sub-HI212/sub-HI212_ses-HI212-071619_ecephys+ogen.nwb: 21 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [28] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [25] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:06:13,941 [    INFO] [249/263] sub-HI212/sub-HI212_ses-HI212-071719_ecephys+ogen.nwb: 36 issues
+2026-12-12 19:06:14,213 [    INFO] [250/263] sub-HI212/sub-HI212_ses-HI212-071519_ecephys+ogen.nwb: 33 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [36] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [33] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:06:14,747 [    INFO] [251/263] sub-HI212/sub-HI212_ses-HI212-072019_ecephys+ogen.nwb: 44 issues
+2026-12-12 19:06:15,080 [    INFO] [252/263] sub-HI159/sub-HI159_ses-HI159-090618_ecephys+ogen.nwb: 41 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [28] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [28] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:06:15,465 [    INFO] [253/263] sub-HI159/sub-HI159_ses-HI159-090418_ecephys+ogen.nwb: 36 issues
+2026-12-12 19:06:15,728 [    INFO] [254/263] sub-HI159/sub-HI159_ses-HI159-090518_ecephys+ogen.nwb: 36 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [61] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:06:16,442 [    INFO] [255/263] sub-HI159/sub-HI159_ses-HI159-090818_ecephys+ogen.nwb: 69 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [70] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [28] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [46] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:06:17,002 [    INFO] [256/263] sub-HI159/sub-HI159_ecephys+ogen.nwb: 36 issues
+2026-12-12 19:06:17,052 [    INFO] [257/263] sub-HI159/sub-HI159_ses-HI159-090918_ecephys+ogen.nwb: 78 issues
+2026-12-12 19:06:17,074 [    INFO] [258/263] sub-HI159/sub-HI159_ses-HI159-090718_ecephys+ogen.nwb: 54 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [25] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:06:17,383 [    INFO] [259/263] sub-HI188/sub-HI188_ses-HI188-041019_ecephys+ogen.nwb: 33 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [37] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:06:17,773 [    INFO] [260/263] sub-HI188/sub-HI188_ses-HI188-041119_ecephys+ogen.nwb: 45 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [22] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [57] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:06:18,108 [    INFO] [261/263] sub-HI200/sub-HI200_ses-HI200-060519_ecephys+ogen.nwb: 30 issues
+2026-12-12 19:06:18,164 [    INFO] [262/263] sub-HI200/sub-HI200_ses-HI200-060619_ecephys+ogen.nwb: 65 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [42] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-12 19:06:18,702 [    INFO] [263/263] sub-HI200/sub-HI200_ses-HI200-060419_ecephys+ogen.nwb: 50 issues
+2026-12-12 19:06:20,458 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 10363
+By severity:
+  ERROR: 1052
+  WARNING: 9048
+  INFO: 263
+By validator:
+  nwbinspector: 9837
+  dandi: 263
+  pynwb: 263
+By standard:
+  N/A: 10100
+  DANDI-LAYOUT: 263
+2026-12-12 19:06:20,468 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.12-19.04.26Z-4158.log
+dandi validate exited with 1
+=== Summarizing results ===
+2026-12-12 19:06:21,449 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.12-19.06.21Z-61718.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/000221/000221/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/000221/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-12T19:06:24+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0: dandi validate (streaming) of Dandiset 000221 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000221 --output ./derivatives bash './code/run.sh' '.' '000221' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000221/draft/dandiset.yaml?versionId=hhcBFR0JuDvy9_EtxkaVHuISHBw3KC6Z'
+Log files location: ./logs/duct_
+Wall Clock Time: 124.422 sec
+Memory Peak Usage (RSS): 2.7 GB
+Memory Average Usage (RSS): 2.1 GB
+Virtual Memory Peak Usage (VSZ): 3.3 TB
+Virtual Memory Average Usage (VSZ): 636.5 GB
+Memory Peak Percentage: 15.50%
+Memory Average Percentage: 12.02%
+CPU Peak Usage: 467.10%
+Average CPU Usage: 258.17%
+
